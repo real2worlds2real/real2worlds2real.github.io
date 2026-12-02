@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>中文微信群 · Real2Worlds2Real</title>
+  <meta name="description" content="加入 Real2Worlds2Real 中文微信群，交流机器人仿真，分享场景与复现经验。">
+  <link rel="stylesheet" href="../css/site.css">
+  <style>
+    body { background: var(--night); color: var(--snow); }
+    .community { width: min(960px, 100%); margin: auto; padding: 0 clamp(20px, 5vw, 48px) 48px; }
+    .community header { padding: 24px 0; border-bottom: 1px solid var(--nline); }
+    .community .brand { font-size: 18px; }
+    .community main { display: grid; grid-template-columns: 1fr minmax(0, 320px); align-items: center; gap: 20px clamp(24px, 5vw, 72px); padding-top: clamp(28px, 8vw, 72px); }
+    .community h1 { margin: 0 0 16px; font-size: clamp(32px, 5vw, 52px); line-height: 1.2; letter-spacing: 0; text-shadow: none; }
+    .community p { margin: 0 0 14px; }
+    .community .instructions { color: var(--snow2); }
+    .community .expires { margin: 24px 0 0; }
+    .community main a { color: var(--glow); text-underline-offset: 4px; }
+    .community a:focus-visible { outline: 3px solid var(--glow); outline-offset: 4px; }
+    .community .qr { display: block; width: min(320px, 100%); justify-self: center; }
+    .community .qr img { width: 100%; height: auto; border-radius: 14px; }
+    .community footer { margin-top: clamp(28px, 6vw, 56px); padding-top: 18px; border-top: 1px solid var(--nline); }
+    .community footer nav { display: flex; flex-wrap: wrap; gap: 12px 24px; }
+    @media (max-width: 680px) { .community main { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="community">
+    <header><a class="brand" href="../" aria-label="Real2Worlds2Real 项目主页">Real<i>2</i>Worlds<i>2</i>Real</a></header>
+    <main>
+      <div>
+        <h1>中文微信群</h1>
+        <p>欢迎来聊机器人仿真，分享你的复现结果。如果你是看完《泰坦尼克号》来的，也欢迎告诉我们，你想让 Astra 重建哪个镜头。</p>
+        <p class="instructions">在电脑上，用微信扫一扫。用手机浏览时，点开群码原图并保存，再用微信扫一扫从相册选图。</p>
+        <p class="expires">群码有效期至 <time datetime="2026-12-08">2026 年 12 月 8 日</time>。</p>
+        <p>群码失效或群满？<a href="https://github.com/real2worlds2real/real2worlds2real/issues/new?title=WeChat%20group%20invite">在 GitHub 提醒我们更新</a>。</p>
+      </div>
+      <a class="qr" href="./wechat-group-20261208.jpg">
+        <img src="./wechat-group-20261208.jpg" alt="Real2Worlds2Real 中文交流群二维码，点开查看原图" width="966" height="1518">
+      </a>
+    </main>
+    <footer>
+      <nav aria-label="项目链接">
+        <a href="https://github.com/real2worlds2real/real2worlds2real/tree/main/examples/titanic">《泰坦尼克号》复现示例</a>
+        <a href="https://github.com/real2worlds2real/real2worlds2real/issues" lang="en">Questions &amp; feedback on GitHub</a>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
